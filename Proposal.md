@@ -1,11 +1,12 @@
-# Display Gym Machine Usage
-
+# Display Gym Equipment Usage
 ### Main Goal
+Show multiple gym machines' usage on an LED matrix, with different colors representing the current usage time vs. the average usage time. Machine usage will be determined using IR beam sensors that will transmit data to an Arduino.
+
+### Basic Goal
 Determine if a gym machine is in use and update it to a display at the front of the gym. This will be done by using an IR sensor to detect if a beam is broken (person sitting at machine). If the beam is broken an LED corresponding to the equipment in an LED matrix will be turned on. After the beam is restored for a set amount of time the LED will be turned off, indicating the equipment is no longer in use.
 
-
 ### Additional Features
-These features I plan on also implementing in the project.
+These features I plan on implementing in the project, and the order I plan on doing them.
 
 **1.** Add multiple sensors to show usage of multiple different machines.
 
