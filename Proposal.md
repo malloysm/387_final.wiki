@@ -16,7 +16,7 @@ These are the features I will implement in the project, and the order I plan on 
 
 **4.** LED color varies based on the current usage vs. the average usage time.
 
-**5.** Send usage updates to Arduino wirelessly, perhaps by using the NRF24L01 chip. Not necessary to the main goal, but I hope to implement it.
+**5.** Send usage updates to Arduino wirelessly, perhaps by using the NRF24L01 chip.
 
 ### Even More Additional Features
 These features will be the last to be implemented if time allows, but are not high on my priority list.
