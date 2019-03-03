@@ -10,11 +10,13 @@ These are the features I will implement in the project, and the order I plan on 
 
 **1.** Add multiple sensors to show usage of multiple different machines.
 
-**2.** Collect data. Keep track of statistics such as: average usage time, peak usage times during the day, average number of uses per day, etc.
+**2.** Collect data. Keep track of statistics such as: average usage time, peak usage times during the day, average number of uses per day, etc. (Assuming the Arduino is on 24/7, or is turned on when the gym opens and turned off when the gym closes)
 
-**3.** LED color varies based on the current usage vs. the average usage time.
+**3.** Store statistic averages using the Arduino's EEPROM.
 
-**4.** Send usage updates to Arduino wirelessly, perhaps by using the NRF24L01 chip. Not necessary to the main goal, but I hope to implement it.
+**4.** LED color varies based on the current usage vs. the average usage time.
+
+**5.** Send usage updates to Arduino wirelessly, perhaps by using the NRF24L01 chip. Not necessary to the main goal, but I hope to implement it.
 
 ### Even More Additional Features
 These features will be the last to be implemented if time allows, but are not high on my priority list.
