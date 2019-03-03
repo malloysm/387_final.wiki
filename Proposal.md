@@ -6,6 +6,7 @@ Determine if a gym machine is in use and update it to a display at the front of 
 
 ### Additional Features
 These features I plan on also implementing in the project.
+
 **1.** Add multiple sensors to show usage of multiple different machines.
 
 **2.** Collect data. Keep track of statistics such as: average usage time, peak usage times during the day, average number of uses per day, etc.
