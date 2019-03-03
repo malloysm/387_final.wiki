@@ -6,7 +6,7 @@ Show multiple gym machines' usage on an LED matrix, with different colors repres
 Determine if a gym machine is in use and update it to a display at the front of the gym. This will be done by using an IR sensor to detect if a beam is broken (person sitting at machine). If the beam is broken an LED corresponding to the equipment in an LED matrix will be turned on. After the beam is restored for a set amount of time the LED will be turned off, indicating the equipment is no longer in use.
 
 ### Additional Features
-These features I plan on implementing in the project, and the order I plan on doing them.
+These are the features I will implement in the project, and the order I plan on doing them.
 
 **1.** Add multiple sensors to show usage of multiple different machines.
 
@@ -14,7 +14,7 @@ These features I plan on implementing in the project, and the order I plan on do
 
 **3.** LED color varies based on the current usage vs. the average usage time.
 
-**4.** Send usage updates to Arduino wirelessly, perhaps by using the NRF24L01 chip.
+**4.** Send usage updates to Arduino wirelessly, perhaps by using the NRF24L01 chip. Not necessary to the main goal, but I hope to implement it.
 
 ### Even More Additional Features
 These features will be the last to be implemented if time allows, but are not high on my priority list.
