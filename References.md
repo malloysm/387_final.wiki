@@ -13,3 +13,10 @@ Setting an Arduino pin to generate a 38 kHz signal
 
 Understanding Arduino's EEPROM memory
 * [Arduino EEPROM Explained](https://randomnerdtutorials.com/arduino-eeprom-explained-remember-last-led-state/)
+
+'Millis()' datatypes and how overflow is handled
+* [Stack Exchange - Arduino Millis()](https://arduino.stackexchange.com/questions/9055/arduino-millis)
+
+Understanding Pointers and References, and how to utilize them in function calls
+* [Pointers vs. References in C++](https://www.geeksforgeeks.org/pointers-vs-references-cpp/)
+
