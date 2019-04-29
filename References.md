@@ -1,12 +1,15 @@
 # References
 
-Mouser link to the IR Receiver (datasheet available here) - [TSSP8038](https://www.mouser.com/ProductDetail/Vishay/TSSP58038/?qs=lgjwDzixuo29LR1eAo9EoA%3D%3D&gclid=Cj0KCQiAk-7jBRD9ARIsAEy8mh4z_a3drxTwQib4im6bSH7g9X8g3gKMjuX38haAFTicfFS0mnBBHDYaAk4CEALw_wcB)
+Mouser link to the IR Receiver (datasheet available here)
+* [TSSP8038](https://www.mouser.com/ProductDetail/Vishay/TSSP58038/?qs=lgjwDzixuo29LR1eAo9EoA%3D%3D&gclid=Cj0KCQiAk-7jBRD9ARIsAEy8mh4z_a3drxTwQib4im6bSH7g9X8g3gKMjuX38haAFTicfFS0mnBBHDYaAk4CEALw_wcB)
 
-How to make and sense IR beams, determining the sensor to use -
+How to make and sense IR beams, determining the sensor to use
 * [Detecting an IR Beam Break with the Arduino IR Library](http://www.righto.com/2010/03/detecting-ir-beam-break-with-arduino-ir.html)
 * [IR Beam Break Senor](http://forum.arduino.cc/index.php?topic=255075.0)
 * [IR Trip Wire/Barrier](https://forum.arduino.cc/index.php?topic=417685.0)
 
-Setting an Arduino pin to generate a 38 kHz signal - [How to create a 38 Khz pulse with arduino using timer or PWM](http://forum.arduino.cc/index.php/topic,102430.0.html)
+Setting an Arduino pin to generate a 38 kHz signal
+* [How to create a 38 Khz pulse with arduino using timer or PWM](http://forum.arduino.cc/index.php/topic,102430.0.html)
 
-Understanding EEPROM - [Arduino EEPROM Explained](https://randomnerdtutorials.com/arduino-eeprom-explained-remember-last-led-state/)
+Understanding EEPROM
+* [Arduino EEPROM Explained](https://randomnerdtutorials.com/arduino-eeprom-explained-remember-last-led-state/)
