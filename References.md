@@ -20,3 +20,11 @@ Understanding Arduino's EEPROM memory
 Understanding Pointers and References, and how to utilize them in function calls
 * [Pointers vs. References in C++](https://www.geeksforgeeks.org/pointers-vs-references-cpp/)
 
+NRF24L01 wireless transmitter tutorial
+* [Getting Started With NRF24L01 Wireless Transceiver](https://www.instructables.com/id/Getting-Started-With-NRF24L01-Wireless-Transceiver/)
+
+Bootloading an ATMEGA328-PU, for use independent of Arduino
+* [ATMEGA328-PU to Arduino Pin Map](https://www.arduino.cc/en/Hacking/PinMapping168)
+* [Bootload ATMEGA328](https://www.arduino.cc/en/Tutorial/ArduinoToBreadboard)
+* [Necessary 'AVR.config' for Bootload to Work](https://forum.arduino.cc/index.php?topic=58670.0)
+
