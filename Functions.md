@@ -1,0 +1,1 @@
+The following are descriptions of each function in the 'Final.ino' code. What they're for and how they work.
