@@ -1,7 +1,7 @@
 # References
 
 Mouser link to the IR Receiver (datasheet available here)
-* [TSSP8038](https://www.mouser.com/ProductDetail/Vishay/TSSP58038/?qs=lgjwDzixuo29LR1eAo9EoA%3D%3D&gclid=Cj0KCQiAk-7jBRD9ARIsAEy8mh4z_a3drxTwQib4im6bSH7g9X8g3gKMjuX38haAFTicfFS0mnBBHDYaAk4CEALw_wcB)
+* [TSSP58038](https://www.mouser.com/ProductDetail/Vishay/TSSP58038/?qs=lgjwDzixuo29LR1eAo9EoA%3D%3D&gclid=Cj0KCQiAk-7jBRD9ARIsAEy8mh4z_a3drxTwQib4im6bSH7g9X8g3gKMjuX38haAFTicfFS0mnBBHDYaAk4CEALw_wcB)
 
 How to make and sense IR beams, determining the sensor to use
 * [Detecting an IR Beam Break with the Arduino IR Library](http://www.righto.com/2010/03/detecting-ir-beam-break-with-arduino-ir.html)
