@@ -11,5 +11,5 @@ How to make and sense IR beams, determining the sensor to use
 Setting an Arduino pin to generate a 38 kHz signal
 * [How to create a 38 Khz pulse with arduino using timer or PWM](http://forum.arduino.cc/index.php/topic,102430.0.html)
 
-Understanding EEPROM
+Understanding Arduino's EEPROM memory
 * [Arduino EEPROM Explained](https://randomnerdtutorials.com/arduino-eeprom-explained-remember-last-led-state/)
