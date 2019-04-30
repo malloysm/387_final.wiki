@@ -22,6 +22,6 @@
 
 ### Even More Additional Features
 
-**1. Not Attempted** Other sensors have been researched but not tested.
+**1. Not Attempted** Other sensors have been researched but not tested. A light sensor or IR range sensor may work better than an IR beam if the gym machine requires all users to sit in the same exact location.
 
 **2. Not Attempted** No gym website/app has been implemented.
