@@ -1,6 +1,6 @@
 The following are descriptions of each function in the 'Final.ino' code. What they're for and how they work.
 
-#Important variables:#
+**Important variables:**
 
 Every gym machine to track will need 5 variables initialized. One to track the beam's state, one size 6 array to track various values, one size 3 array to implement timers, and two storage variables (avg number of uses, and avg use time per day). How to initialize and use these variables is described in detailed comments within the code. 
 
@@ -9,7 +9,7 @@ Every gym machine to track will need 5 variables initialized. One to track the b
 `unsigned long 'tVariable'[2] = {turn off delay, turn on time, total use time}` - Initialized with 0's. Program uses this array to keep track of the total usage time of a gym machine during the day.
 
 
-#Functions:#
+**Functions:**
 
 `uint16_t XY(uint8_t row, uint8_t column)` - returns the correct LED index number given its X/Y coordinates in the LED matrix. This is called by the 'Change1LED' function and does not need to be called by the user.
 
