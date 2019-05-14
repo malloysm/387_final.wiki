@@ -4,7 +4,7 @@ This page provides an in depth description of the project, and the process in wh
 
 **Getting the IR Beams Working**: The first step was getting the IR Receivers to work. This required driving the IR LEDs at 38kHz. For this, help from the Arduino Forums was used to learn how to directly control the Arduino's built in pin timers. See the Reference Page for more information. With this code in the setup, the IR LEDs are driven at 38 kHz without needing any external circuitry or code in the main loop. To test that it was working, the pin was connected to an Oscilloscope to check the frequency. The frequency was measured at about 38.17 kHz, which will work for the IR Receivers. The waveform is shown in the image below.
 
-**IMAGE**
+![38 kHz Waveform](https://github.com/malloysm/387_final/blob/master/Oscilloscope.JPG?raw=true)
 
 Next, the IR Receiver and an IR LED were setup along with an indicator LED to view the beam's state. When the beam was complete, the indicator LED would be on; and when the beam was broken, the indicator LED would be off. This worked well, so the distance the beam would work at was tested. It successfully worked up to 6 feet away (limited by the length of wire I had).
 
@@ -20,7 +20,7 @@ Continuing, the EEPROM has 1024 bytes. 2 bytes are needed for storing the day co
 
 **ATMEGA Chip:** I did not have the time to implement wireless functionality, but I did start the process. Each wireless chip needs its own microprocessor, but I did not want to spend a lot of money on Arduinos or mini Arduinos. Instead, I purchased the ATMEGA chips directly. Bootloading was supposed to be a simple process according to Arduino's website, but I had a lot of trouble. It turns out it is simple to bootload ATMEGA328P-PU chips, but I had bought ATMEGA328-PU chips which were slightly cheaper. After a lot of searching to fix the issue, I finally came across a topic on the Arduino Forum that said the 'AVR.config' file needed some values change directly. After doing that, the new chips were bootloaded. Then the 'AVR.config' file had to be returned to normal in order to upload code again. I was now able to use my ATMEGA chips without needing the Arduino. This was as far as I got into implement wireless functionality. This brings the project to its current state, so the schematic of the setup is shown below.
 
-**IMAGE**
+![Schematic of Setup](https://github.com/malloysm/387_final/blob/master/schem_labeled.png?raw=true)
 
 **Final Version:** After all this, and some more minor changes and debugging, the project has reached its current state. It accurately tracks IR beams to determine machine usage, and keeps track of the use amount and time to create statistics. The statistics are saved at the end of the day to create a running average, which is used to set the LED color based on current use time vs. average use time. Even more, the code is simple to edit to add or subtract the number of machines being tracked, especially since the code is very well commented to aid in understanding. Continuing, through the project bootloading ATMEGA chips was learned, which will help circumvent costs of the system. To finish, click the images below to watch the videos of the project. The first is a description of the setup, and the second is the demo itself.
 
