@@ -22,10 +22,9 @@ Continuing, the EEPROM has 1024 bytes. 2 bytes are needed for storing the day co
 
 ![Schematic of Setup](https://github.com/malloysm/387_final/blob/master/schem_labeled.png?raw=true)
 
-**Final Version:** After all this, and some more minor changes and debugging, the project has reached its current state. It accurately tracks IR beams to determine machine usage, and keeps track of the use amount and time to create statistics. The statistics are saved at the end of the day to create a running average, which is used to set the LED color based on current use time vs. average use time. Even more, the code is simple to edit to add or subtract the number of machines being tracked, especially since the code is very well commented to aid in understanding. Continuing, through the project bootloading ATMEGA chips was learned, which will help circumvent costs of the system. To finish, click the images below to watch the videos of the project. The first is a description of the setup, and the second is the demo itself.
+**Final Version:** After all this, and some more minor changes and debugging, the project has reached its current state. It accurately tracks IR beams to determine machine usage, and keeps track of the use amount and time to create statistics. The statistics are saved at the end of the day to create a running average, which is used to set the LED color based on current use time vs. average use time. Even more, the code is simple to edit to add or subtract the number of machines being tracked, especially since the code is very well commented to aid in understanding. Continuing, through the project bootloading ATMEGA chips was learned, which will help circumvent costs of the system. To finish, click the links below to watch the videos of the project. The first is a description of the setup, and the second is the demo itself.
 
-Click the image to watch the setup description:
-[![Watch the video](https://img.youtube.com/vi/xmA4FOuu5sk/maxresdefault.jpg)](https://youtu.be/xmA4FOuu5sk)
+Setup description video: [Gym Machine Use Tracking Setup Explained](https://youtu.be/xmA4FOuu5sk)
 
 Click the image to watch the demo in action:
 [![Watch the video](https://img.youtube.com/vi/YIKA2MfgbKQ/maxresdefault.jpg)](https://youtu.be/YIKA2MfgbKQ)
